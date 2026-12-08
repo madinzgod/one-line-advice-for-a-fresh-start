@@ -8,8 +8,8 @@ someone beginning again, written to be acted on the same day it is read.
 import os
 
 LINE = (
-    "Call the person you've been avoiding, tell them the truth, "
-    "and let the fresh start begin there."
+    "Call the person you've been avoiding and tell them the truth — "
+    "that's where the fresh start begins."
 )
 
 
