@@ -3,6 +3,11 @@
 
 Writes one line to /output/entry.txt: a single sentence of advice for
 someone beginning again, written to be acted on the same day it is read.
+
+The advice works by shrinking the first step until it fits inside a
+single day, then naming three concrete small acts (one drawer, one call,
+one apology) so the reader has something to do at once instead of a
+vague fresh start.
 """
 
 import os
