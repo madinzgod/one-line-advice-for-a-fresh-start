@@ -1,0 +1,24 @@
+#!/usr/bin/env python3
+"""Entry for make.fun's "One Line, Anyone: Advice for a Fresh Start" bounty.
+
+Writes one line to /output/entry.txt: a single sentence of advice for
+someone starting over, small enough to act on the same day.
+"""
+
+import os
+
+LINE = (
+    "Begin again at the size of a Tuesday: make the bed, pay the smallest "
+    "bill, tell one person the truth."
+)
+
+
+def main() -> None:
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(out_dir, exist_ok=True)
+    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as fh:
+        fh.write(LINE)
+
+
+if __name__ == "__main__":
+    main()
