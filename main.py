@@ -8,8 +8,8 @@ someone beginning again, written to be acted on the same day it is read.
 import os
 
 LINE = (
-    "Forgive yourself for yesterday before breakfast, then do one "
-    "small thing your future self will thank you for."
+    "Start over by shrinking the first step until it fits inside "
+    "today: one drawer, one call, one apology."
 )
 
 
