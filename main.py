@@ -2,14 +2,14 @@
 """Entry for make.fun's "One Line, Anyone: Advice for a Fresh Start" bounty.
 
 Writes one line to /output/entry.txt: a single sentence of advice for
-someone starting over, small enough to act on the same day.
+someone beginning again, written to be acted on the same day it is read.
 """
 
 import os
 
 LINE = (
-    "Begin again at the size of a Tuesday: make the bed, pay the smallest "
-    "bill, tell one person the truth."
+    "Nobody starts over from zero; you start from everything you "
+    "survived, so pick one small thing and do it gently today."
 )
 
 
